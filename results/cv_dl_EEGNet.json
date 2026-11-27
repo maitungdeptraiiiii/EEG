@@ -1,0 +1,517 @@
+{
+  "model": "EEGNet",
+  "type": "DL",
+  "epochs": 20,
+  "folds": {
+    "0": {
+      "test_subjects": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.908075202042739,
+        "Balanced Accuracy": 0.8409471218206158,
+        "Recall Target": 0.7777777777777778,
+        "Precision Target": 0.5688487584650113,
+        "Macro F1": 0.7945295172299799,
+        "Accuracy": 0.8864421416234888
+      },
+      "per_subject": {
+        "1": {
+          "ROC-AUC": 0.8252764142991719,
+          "Balanced Accuracy": 0.7517105458872527,
+          "Recall Target": 0.6419753086419753,
+          "Precision Target": 0.4297520661157025,
+          "Macro F1": 0.7061705124487344,
+          "Accuracy": 0.8307426597582038
+        },
+        "2": {
+          "ROC-AUC": 0.9366850116515445,
+          "Balanced Accuracy": 0.7752119589468986,
+          "Recall Target": 0.5925925925925926,
+          "Precision Target": 0.6956521739130435,
+          "Macro F1": 0.7932142857142856,
+          "Accuracy": 0.9067357512953368
+        },
+        "3": {
+          "ROC-AUC": 0.9825474738460013,
+          "Balanced Accuracy": 0.9464896623531162,
+          "Recall Target": 0.9753086419753086,
+          "Precision Target": 0.6583333333333333,
+          "Macro F1": 0.8705687861632277,
+          "Accuracy": 0.92573402417962
+        },
+        "4": {
+          "ROC-AUC": 0.9506916555109326,
+          "Balanced Accuracy": 0.8903763200951955,
+          "Recall Target": 0.9012345679012346,
+          "Precision Target": 0.5488721804511278,
+          "Macro F1": 0.8051045461745604,
+          "Accuracy": 0.8825561312607945
+        }
+      },
+      "seconds": 382.7
+    },
+    "1": {
+      "test_subjects": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.766941996380584,
+        "Balanced Accuracy": 0.7445708760969805,
+        "Recall Target": 0.6327160493827161,
+        "Precision Target": 0.4175152749490835,
+        "Macro F1": 0.6984816071465882,
+        "Accuracy": 0.8251295336787565
+      },
+      "per_subject": {
+        "5": {
+          "ROC-AUC": 0.9759036144578314,
+          "Balanced Accuracy": 0.9408746095493083,
+          "Recall Target": 0.9259259259259259,
+          "Precision Target": 0.7731958762886598,
+          "Macro F1": 0.9070626003210273,
+          "Accuracy": 0.9516407599309153
+        },
+        "6": {
+          "ROC-AUC": 0.9027715801477514,
+          "Balanced Accuracy": 0.81871932173137,
+          "Recall Target": 0.7037037037037037,
+          "Precision Target": 0.6333333333333333,
+          "Macro F1": 0.8044579533941236,
+          "Accuracy": 0.9015544041450777
+        },
+        "7": {
+          "ROC-AUC": 0.737939411968863,
+          "Balanced Accuracy": 0.705228320690168,
+          "Recall Target": 0.6172839506172839,
+          "Precision Target": 0.32679738562091504,
+          "Macro F1": 0.6411643911643912,
+          "Accuracy": 0.768566493955095
+        },
+        "8": {
+          "ROC-AUC": 0.546221924735981,
+          "Balanced Accuracy": 0.5134612524170757,
+          "Recall Target": 0.2839506172839506,
+          "Precision Target": 0.152317880794702,
+          "Macro F1": 0.4987059655917182,
+          "Accuracy": 0.6787564766839378
+        }
+      },
+      "seconds": 373.0
+    },
+    "2": {
+      "test_subjects": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.9668659204720116,
+        "Balanced Accuracy": 0.8983154841588576,
+        "Recall Target": 0.8518518518518519,
+        "Precision Target": 0.7150259067357513,
+        "Macro F1": 0.8685896100724695,
+        "Accuracy": 0.9317789291882557
+      },
+      "per_subject": {
+        "9": {
+          "ROC-AUC": 0.9884228271109128,
+          "Balanced Accuracy": 0.9515097426744012,
+          "Recall Target": 0.9753086419753086,
+          "Precision Target": 0.6869565217391305,
+          "Macro F1": 0.8833107047392762,
+          "Accuracy": 0.9343696027633851
+        },
+        "10": {
+          "ROC-AUC": 0.9680698101046159,
+          "Balanced Accuracy": 0.9075933363081957,
+          "Recall Target": 0.9135802469135802,
+          "Precision Target": 0.6016260162601627,
+          "Macro F1": 0.8333949932174127,
+          "Accuracy": 0.9032815198618307
+        },
+        "11": {
+          "ROC-AUC": 0.9141504288759978,
+          "Balanced Accuracy": 0.761862263870296,
+          "Recall Target": 0.5679012345679012,
+          "Precision Target": 0.6764705882352942,
+          "Macro F1": 0.7804790443059445,
+          "Accuracy": 0.9015544041450777
+        },
+        "12": {
+          "ROC-AUC": 0.9987604739947444,
+          "Balanced Accuracy": 0.9722965937825376,
+          "Recall Target": 0.9506172839506173,
+          "Precision Target": 0.9625,
+          "Macro F1": 0.974750337970433,
+          "Accuracy": 0.9879101899827288
+        }
+      },
+      "seconds": 447.1
+    },
+    "3": {
+      "test_subjects": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.8269776637413854,
+        "Balanced Accuracy": 0.7680258069314294,
+        "Recall Target": 0.7253086419753086,
+        "Precision Target": 0.3839869281045752,
+        "Macro F1": 0.6880272505272504,
+        "Accuracy": 0.7987910189982729
+      },
+      "per_subject": {
+        "13": {
+          "ROC-AUC": 0.9647230898904258,
+          "Balanced Accuracy": 0.8920868659824484,
+          "Recall Target": 0.8765432098765432,
+          "Precision Target": 0.6068376068376068,
+          "Macro F1": 0.8294191919191919,
+          "Accuracy": 0.9032815198618307
+        },
+        "14": {
+          "ROC-AUC": 0.7992959492290147,
+          "Balanced Accuracy": 0.7465789082254946,
+          "Recall Target": 0.7160493827160493,
+          "Precision Target": 0.3431952662721893,
+          "Macro F1": 0.6582114537444934,
+          "Accuracy": 0.768566493955095
+        },
+        "15": {
+          "ROC-AUC": 0.8484059695572413,
+          "Balanced Accuracy": 0.7751004016064257,
+          "Recall Target": 0.6666666666666666,
+          "Precision Target": 0.48214285714285715,
+          "Macro F1": 0.7357512953367875,
+          "Accuracy": 0.853195164075993
+        },
+        "16": {
+          "ROC-AUC": 0.7451286627993455,
+          "Balanced Accuracy": 0.6583370519113491,
+          "Recall Target": 0.6419753086419753,
+          "Precision Target": 0.24299065420560748,
+          "Macro F1": 0.5656106997662863,
+          "Accuracy": 0.6701208981001727
+        }
+      },
+      "seconds": 430.3
+    },
+    "4": {
+      "test_subjects": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.925871696663196,
+        "Balanced Accuracy": 0.8350252863305072,
+        "Recall Target": 0.7654320987654321,
+        "Precision Target": 0.5662100456621004,
+        "Macro F1": 0.7910923925207023,
+        "Accuracy": 0.885146804835924
+      },
+      "per_subject": {
+        "17": {
+          "ROC-AUC": 0.8232188011304477,
+          "Balanced Accuracy": 0.6487431206306709,
+          "Recall Target": 0.345679012345679,
+          "Precision Target": 0.5384615384615384,
+          "Macro F1": 0.6729653401797175,
+          "Accuracy": 0.8670120898100173
+        },
+        "18": {
+          "ROC-AUC": 0.9608309782339234,
+          "Balanced Accuracy": 0.8949501710545886,
+          "Recall Target": 0.8641975308641975,
+          "Precision Target": 0.6542056074766355,
+          "Macro F1": 0.8475981574906777,
+          "Accuracy": 0.917098445595855
+        },
+        "19": {
+          "ROC-AUC": 0.9605582825127671,
+          "Balanced Accuracy": 0.8717462442362041,
+          "Recall Target": 0.9382716049382716,
+          "Precision Target": 0.4393063583815029,
+          "Macro F1": 0.742796669221657,
+          "Accuracy": 0.8238341968911918
+        },
+        "20": {
+          "ROC-AUC": 0.9858941940601913,
+          "Balanced Accuracy": 0.9246616094005652,
+          "Recall Target": 0.9135802469135802,
+          "Precision Target": 0.6981132075471698,
+          "Macro F1": 0.8756395358442974,
+          "Accuracy": 0.9326424870466321
+        }
+      },
+      "seconds": 429.5
+    },
+    "5": {
+      "test_subjects": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.9546689047165388,
+        "Balanced Accuracy": 0.8591525654402759,
+        "Recall Target": 0.7720364741641338,
+        "Precision Target": 0.7016574585635359,
+        "Macro F1": 0.8446336265801626,
+        "Accuracy": 0.9217614365113296
+      },
+      "per_subject": {
+        "21": {
+          "ROC-AUC": 0.9456591799295949,
+          "Balanced Accuracy": 0.8412539045069165,
+          "Recall Target": 0.7407407407407407,
+          "Precision Target": 0.6741573033707865,
+          "Macro F1": 0.8276375327458919,
+          "Accuracy": 0.9136442141623489
+        },
+        "22": {
+          "ROC-AUC": 0.9773910456641379,
+          "Balanced Accuracy": 0.8024691358024691,
+          "Recall Target": 0.6049382716049383,
+          "Precision Target": 1.0,
+          "Macro F1": 0.8613588745884466,
+          "Accuracy": 0.9447322970639033
+        },
+        "23": {
+          "ROC-AUC": 0.9517340650443075,
+          "Balanced Accuracy": 0.8915478386037515,
+          "Recall Target": 0.8604651162790697,
+          "Precision Target": 0.6491228070175439,
+          "Macro F1": 0.844155069582505,
+          "Accuracy": 0.9137645107794361
+        },
+        "24": {
+          "ROC-AUC": 0.9707380082966938,
+          "Balanced Accuracy": 0.8990361924634225,
+          "Recall Target": 0.8765432098765432,
+          "Precision Target": 0.6454545454545455,
+          "Macro F1": 0.8463391476548301,
+          "Accuracy": 0.9152249134948097
+        }
+      },
+      "seconds": 433.5
+    },
+    "6": {
+      "test_subjects": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.9605056026575438,
+        "Balanced Accuracy": 0.9060873122118102,
+        "Recall Target": 0.9135802469135802,
+        "Precision Target": 0.5943775100401606,
+        "Macro F1": 0.8299135965668525,
+        "Accuracy": 0.9006908462867013
+      },
+      "per_subject": {
+        "25": {
+          "ROC-AUC": 0.95232782983787,
+          "Balanced Accuracy": 0.894801427933958,
+          "Recall Target": 0.8518518518518519,
+          "Precision Target": 0.69,
+          "Macro F1": 0.8592093283645391,
+          "Accuracy": 0.92573402417962
+        },
+        "26": {
+          "ROC-AUC": 0.9444692349645496,
+          "Balanced Accuracy": 0.8750185928900789,
+          "Recall Target": 0.8765432098765432,
+          "Precision Target": 0.5298507462686567,
+          "Macro F1": 0.7915263015117513,
+          "Accuracy": 0.8739205526770294
+        },
+        "27": {
+          "ROC-AUC": 0.9840101145322029,
+          "Balanced Accuracy": 0.9355942287669194,
+          "Recall Target": 0.9876543209876543,
+          "Precision Target": 0.5797101449275363,
+          "Macro F1": 0.8338804032269829,
+          "Accuracy": 0.8981001727115717
+        },
+        "28": {
+          "ROC-AUC": 0.9702513758738658,
+          "Balanced Accuracy": 0.9189349992562843,
+          "Recall Target": 0.9382716049382716,
+          "Precision Target": 0.6031746031746031,
+          "Macro F1": 0.8382328289062619,
+          "Accuracy": 0.9050086355785838
+        }
+      },
+      "seconds": 432.4
+    },
+    "7": {
+      "test_subjects": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.9600345827755465,
+        "Balanced Accuracy": 0.9051483712628291,
+        "Recall Target": 0.8981481481481481,
+        "Precision Target": 0.6244635193133047,
+        "Macro F1": 0.8412851956061914,
+        "Accuracy": 0.9101899827288429
+      },
+      "per_subject": {
+        "29": {
+          "ROC-AUC": 0.9533442411621796,
+          "Balanced Accuracy": 0.8898185333928306,
+          "Recall Target": 0.9382716049382716,
+          "Precision Target": 0.49032258064516127,
+          "Macro F1": 0.7764807529688591,
+          "Accuracy": 0.8549222797927462
+        },
+        "30": {
+          "ROC-AUC": 0.9801180028757003,
+          "Balanced Accuracy": 0.9373047746541723,
+          "Recall Target": 0.9629629629629629,
+          "Precision Target": 0.639344262295082,
+          "Macro F1": 0.8596291233590385,
+          "Accuracy": 0.918825561312608
+        },
+        "31": {
+          "ROC-AUC": 0.9953641727403442,
+          "Balanced Accuracy": 0.9685780157667707,
+          "Recall Target": 0.9753086419753086,
+          "Precision Target": 0.8061224489795918,
+          "Macro F1": 0.9306155522965516,
+          "Accuracy": 0.9637305699481865
+        },
+        "32": {
+          "ROC-AUC": 0.9101591551390749,
+          "Balanced Accuracy": 0.8248921612375427,
+          "Recall Target": 0.7160493827160493,
+          "Precision Target": 0.6373626373626373,
+          "Macro F1": 0.8088117364026605,
+          "Accuracy": 0.9032815198618307
+        }
+      },
+      "seconds": 430.0
+    },
+    "8": {
+      "test_subjects": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.9631891764589221,
+        "Balanced Accuracy": 0.9039584262977838,
+        "Recall Target": 0.8827160493827161,
+        "Precision Target": 0.6574712643678161,
+        "Macro F1": 0.8526701018197331,
+        "Accuracy": 0.9192573402417962
+      },
+      "per_subject": {
+        "33": {
+          "ROC-AUC": 0.9868114433040804,
+          "Balanced Accuracy": 0.9391640636620556,
+          "Recall Target": 0.9506172839506173,
+          "Precision Target": 0.6814159292035398,
+          "Macro F1": 0.8761603285280404,
+          "Accuracy": 0.9309153713298791
+        },
+        "34": {
+          "ROC-AUC": 0.955426644851009,
+          "Balanced Accuracy": 0.8940948981109624,
+          "Recall Target": 0.8765432098765432,
+          "Precision Target": 0.6173913043478261,
+          "Macro F1": 0.8341783698926557,
+          "Accuracy": 0.9067357512953368
+        },
+        "35": {
+          "ROC-AUC": 0.9497991967871485,
+          "Balanced Accuracy": 0.8981109623679905,
+          "Recall Target": 0.8765432098765432,
+          "Precision Target": 0.6396396396396397,
+          "Macro F1": 0.8439117494824017,
+          "Accuracy": 0.9136442141623489
+        },
+        "36": {
+          "ROC-AUC": 0.9606822351132926,
+          "Balanced Accuracy": 0.8844637810501265,
+          "Recall Target": 0.8271604938271605,
+          "Precision Target": 0.6979166666666666,
+          "Macro F1": 0.856614661621659,
+          "Accuracy": 0.92573402417962
+        }
+      },
+      "seconds": 428.8
+    },
+    "9": {
+      "test_subjects": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "fold_metrics": {
+        "ROC-AUC": 0.955605856508716,
+        "Balanced Accuracy": 0.9011096049243781,
+        "Recall Target": 0.9144542772861357,
+        "Precision Target": 0.570902394106814,
+        "Macro F1": 0.8182925652530516,
+        "Accuracy": 0.891511387163561
+      },
+      "per_subject": {
+        "37": {
+          "ROC-AUC": 0.9792582656432421,
+          "Balanced Accuracy": 0.9103261544576098,
+          "Recall Target": 0.9876543209876543,
+          "Precision Target": 0.49079754601226994,
+          "Macro F1": 0.781816220880069,
+          "Accuracy": 0.8546712802768166
+        },
+        "38": {
+          "ROC-AUC": 0.9588872212692968,
+          "Balanced Accuracy": 0.8629931389365352,
+          "Recall Target": 0.75,
+          "Precision Target": 0.8372093023255814,
+          "Macro F1": 0.8794479330193616,
+          "Accuracy": 0.9440353460972017
+        },
+        "39": {
+          "ROC-AUC": 0.9943477614160344,
+          "Balanced Accuracy": 0.9508032128514057,
+          "Recall Target": 1.0,
+          "Precision Target": 0.6230769230769231,
+          "Macro F1": 0.8580150838016786,
+          "Accuracy": 0.9153713298791019
+        },
+        "40": {
+          "ROC-AUC": 0.975804452377411,
+          "Balanced Accuracy": 0.8879592443849472,
+          "Recall Target": 0.9506172839506173,
+          "Precision Target": 0.4695121951219512,
+          "Macro F1": 0.7644500078235018,
+          "Accuracy": 0.842832469775475
+        }
+      },
+      "seconds": 432.7
+    }
+  }
+}
